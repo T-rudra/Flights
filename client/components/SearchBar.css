@@ -1,0 +1,29 @@
+.search-bar {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0;
+  background: #333;
+  padding: 1.5rem;
+  border-radius: 8px;
+  flex-wrap: wrap;
+}
+
+.input-group {
+  flex: 1;
+  min-width: 150px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background: #1a1a1a;
+  color: white;
+}
+
+.search-bar button {
+  background: #0066cc;
+  padding: 0.5rem 2rem;
+  align-self: flex-end;
+}

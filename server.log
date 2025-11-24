@@ -1,0 +1,38 @@
+nohup: ignoring input
+
+> flights@1.0.0 start
+> node server/index.js
+
+✈️  Server running on port 5000
+📍 Open http://localhost:5000 in your browser
+No OpenAI API key. Using mock parser.
+Search params: {
+  origin: 'SFO',
+  destination: 'JFK',
+  departureDate: '2025-12-01',
+  returnDate: undefined,
+  airlines: [ 'UA' ],
+  routingCodes: [ 'C:UA' ]
+}
+Launching Puppeteer browser... headless= true
+[1m[43m[30m
+  Puppeteer old Headless deprecation warning:[0m[33m
+    In the near future `headless: true` will default to the new Headless mode
+    for Chrome instead of the old Headless implementation. For more
+    information, please see https://developer.chrome.com/articles/new-headless/.
+    Consider opting in early by passing `headless: "new"` to `puppeteer.launch()`
+    If you encounter any bugs, please report them to https://github.com/puppeteer/puppeteer/issues/new/choose.[0m
+
+Automation error: Error: Failed to launch the browser process!
+/home/codespace/.cache/puppeteer/chrome-headless-shell/linux-121.0.6167.85/chrome-headless-shell-linux64/chrome-headless-shell: error while loading shared libraries: libatk-1.0.so.0: cannot open shared object file: No such file or directory
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+    at Interface.onClose (/workspaces/Flights/node_modules/@puppeteer/browsers/lib/cjs/launch.js:267:24)
+    at Interface.emit (node:events:531:35)
+    at Interface.close (node:internal/readline/interface:530:10)
+    at Socket.onend (node:internal/readline/interface:260:10)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
